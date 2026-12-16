@@ -2,7 +2,7 @@ from datetime import date, datetime
 from django.shortcuts import render
 
 def calcular_cumpleanios(request):
-contexto = {}
+    contexto = {}
 
     if request.method == 'POST':
         nombre = request.POST.get('nombre', '').strip()
